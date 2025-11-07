@@ -1,0 +1,19 @@
+HOW TO ADD MOP ICON:
+
+1. Find or take a photo of a cleaning mop
+2. Resize it to approximately 64x64 pixels (small icon size)
+3. Save it as "mop-icon.png" in this images folder
+4. The icon will automatically appear in the header next to the company name
+
+Alternative options:
+- You can use a transparent PNG image of a mop
+- Recommended size: 64x64px to 128x128px
+- File formats: PNG (with transparency) or JPG
+
+If the image doesn't load, the system will show a mop emoji (🧹) as a fallback.
+
+
+
+
+
+
